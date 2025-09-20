@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Relationship vs Closed Relationship</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+            color: #ff6b6b;
+            text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+        }
+
+        .table-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .point {
+            width: calc(33.333% - 14px);
+            min-width: 300px;
+            background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+            border-radius: 15px;
+            padding: 20px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .point:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 107, 107, 0.3);
+        }
+
+        .point-number {
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            z-index: 2;
+        }
+
+        .point-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .point-text {
+            margin-top: 10px;
+            font-size: 1rem;
+            color: #e0e0e0;
+        }
+
+        .point-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-top: 15px;
+            opacity: 0.8;
+            transition: filter 2s ease, box-shadow 2s ease;
+        }
+
+        .point.active .point-image {
+            filter: hue-rotate(45deg) saturate(1.5);
+            box-shadow: 0 0 30px rgba(255, 107, 107, 0.7);
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(255, 107, 107, 0.5); }
+            50% { box-shadow: 0 0 25px rgba(255, 107, 107, 0.9), 0 0 35px rgba(255, 107, 107, 0.7); }
+        }
+
+        .point.active {
+            animation: glow 2s infinite;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .point {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .point {
+                width: 100%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Open Relationship vs Closed Relationship</h1>
+        
+        <div class="table-container">
+            <!-- Point 1 -->
+            <div class="point" data-point="1">
+                <div class="point-number">1</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Una kasi ng dahil sa emotional draining hindi na kami para sa isat-isa ang desisyon ni babae kung magiging kasintahan nyako sya talaga ang may hawak sa puso ko kung utak pala ang kinuha nya sakin. 50/50 wasak ang aming nararamdaman sa isat-isa hindi kami compatible kaya walang forever sa kanya
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/emotional-drain/400/200.jpg" alt="Emotional Drain" class="point-image">
+            </div>
+
+            <!-- Point 2 -->
+            <div class="point" data-point="2">
+                <div class="point-number">2</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Wag ka papayag sa hanggang magkaibigan nalang tayo kung yung mga best friends nga na hindi naging magkarelasyon nagkahiwalay pano pa kaya yung months, years na walang closure. Bagsak nayan itapon na sa ere kasi sa kanya narin mismo nagmumula kung pwede ba sya maging more than friends pero no term such things as platonic relationship, friendzones, break ups na paulit-ulit, katangahan 101, at kung walang porn iwan si ex hanap ako iba. Mali yun its bullshit kung gusto mo dumami mga kaibigan mong mga babae.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/friendzone/400/200.jpg" alt="Friendzone" class="point-image">
+            </div>
+
+            <!-- Point 3 -->
+            <div class="point" data-point="3">
+                <div class="point-number">3</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Ok lang mag-open up tungkol sa past basta green flag tayo basta lahat sila mga single safe sa party pero kung lahat sila taken matakot ka nga kasi kapag nakarating ito kayna third wheel boyfriends ha sasabihin ano na ba status natin. Ex mo ba ito akala ko ba break na kayo bakit kayo parin. Tapos kapag si ex girlfriends nagloko sabi tropa lang kami hindi naman naging kami. Ang tawag sayo tanga hindi makamove on.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/open-relationship/400/200.jpg" alt="Open Relationship" class="point-image">
+            </div>
+
+            <!-- Point 4 -->
+            <div class="point" data-point="4">
+                <div class="point-number">4</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Mahalaga ang loyalty at trust sa mga relasyon ang loyalty para sakin kapag malawak ang pag-iisip mo sa mga bagay bagay hindi madali masira yun edi ang tunay na nagmamahal ay nagtitiwala kung selos ang pinairal ni ex hanap sya ng iba wag ka magstay kung ayaw mo na kasi kapag ang trust nasira yun ay mahirap ng ibalik utak ang problema hindi puso. Ngayon kung puso na ang papairalin ng mga karelasyon mo safe sila sa party walang sabit.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/trust-loyalty/400/200.jpg" alt="Trust & Loyalty" class="point-image">
+            </div>
+
+            <!-- Point 5 -->
+            <div class="point" data-point="5">
+                <div class="point-number">5</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Kung gusto mo dumami ang mga karelasyon mo hayaan mo sila magkagusto sayo. Ang hirap kasi sa mga lalaki sila ang manligaw habang ang babae ayaw nya magpaligaw sayo. Kasi kung babae mambusted satin edi sana hindi nalang ako nag-1 is to 1 dapat polygamy na kami. Kasi hindi mo nga alam kung tatagal ba ang relasyon na binubuo nyo. E kasi kung sex lang pala habol ng isang lalaki e diba dapat babae nalang manligaw para kung sex pala ang habol nya hindi kami mag-aaway nyan at magkakasundo nalang kami.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/polygamy/400/200.jpg" alt="Polygamy" class="point-image">
+            </div>
+
+            <!-- Point 6 -->
+            <div class="point" data-point="6">
+                <div class="point-number">6</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Ang tunay na nagmamahal ay hindi napapagot ang tunay na nagmamahal friendzones muna para maging kayo for real mahirap kasi kapag premature wala pa ngang kayo nun kapag hindi na sya loyal sayo maghahanap na kaagad sya ng iba. Hint mo age 30 para kapag may nararamdaman ka na talaga para sa mga isla saka mo lang mamadaliin lahat. Wag lang mapressure yung babae. Gaya nga ng sinabi ko in the first place kung para sya talaga sayo Si babae ang magfirst move ng panliligaw kasi kapag lalaki baka busted abot kasi hanggang kaibigan lang pero dapat may kabit na dapat yan ako aalis ako sa party kasalanan nya yun.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/love-stages/400/200.jpg" alt="Love Stages" class="point-image">
+            </div>
+
+            <!-- Point 7 -->
+            <div class="point" data-point="7">
+                <div class="point-number">7</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Wag na talaga magpakasal planuhin na natin yung estilo nina Bugoy na Kokoy maraming asawa pero kasal lahat sa puso. Dahil ang tunay na nagmamahal ay nagpaparaya kapag may mga nang-iwan may iba babalik sa pary basta hindi sila nangiwan hindi sila makakamove on sayo. Lahat sila patay na patay sayo. Mahirap yung word na mahal kita kasi kung hindi kita mahal dapat sya tanga kasi sya nakipagbreak kaya hindi nako babalik babalik ako sa single pero taken nako sa lahat.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/multiple-relationships/400/200.jpg" alt="Multiple Relationships" class="point-image">
+            </div>
+
+            <!-- Point 8 -->
+            <div class="point" data-point="8">
+                <div class="point-number">8</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Let’s say nanligaw nga yung lalaki pero dapat si babae ang green flag patay na patay sila sayo kahit ayaw bati aasa sya na yung puso nya habambuhay nayan yung forever kasi kung walang forever sagot nya sayang pinaghirapan ko kung napupunta lang lahat ng yun sa wala
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/green-flag/400/200.jpg" alt="Green Flag" class="point-image">
+            </div>
+
+            <!-- Point 9 -->
+            <div class="point" data-point="9">
+                <div class="point-number">9</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Ibatas na ang polygamy lahat sila taken kasi kapag hindi taken lahat may sabit wasak sila kung silang babae lamang ang pwede manligaw hindi ka mahihirapan magmahal ng tapat at totoo. 
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/polygamy-law/400/200.jpg" alt="Polygamy Law" class="point-image">
+            </div>
+
+            <!-- Point 10 -->
+            <div class="point" data-point="10">
+                <div class="point-number">10</div>
+                <div class="point-content">
+                    <div class="point-text">
+                        Kung babae silang lahat manlibog sila gamit lang ng condom. Kasi dito malalawak at maiinit ang pagsasamahan ninyong lahat at dito narin titibay ang relasyon ninyo multiple wives gusto ko ayoko na sa 1 is to 1 sinubukan ko nayan ilang beses dapat babae lamang ang magdesisyon matakot ka dapat oo lagi ang sagot nya isang sagot isang tanong mahal mo ba ako o hindi. Kung hindi ang sagot nya busted na kitang hayop ka.
+                    </div>
+                </div>
+                <img src="https://picsum.photos/seed/open-relationship-benefits/400/200.jpg" alt="Open Relationship Benefits" class="point-image">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Text-to-Speech functionality
+        const speechSynthesis = window.speechSynthesis;
+
+        // Audio files mapping (you can replace with actual audio URLs)
+        const audioFiles = {
+            1: "audio_point_1.mp3",
+            2: "audio_point_2.mp3",
+            3: "audio_point_3.mp3",
+            4: "audio_point_4.mp3",
+            5: "audio_point_5.mp3",
+            6: "audio_point_6.mp3",
+            7: "audio_point_7.mp3",
+            8: "audio_point_8.mp3",
+            9: "audio_point_9.mp3",
+            10: "audio_point_10.mp3"
+        };
+
+        // Function to speak text with AI voices
+        function speakText(text, pointNumber) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set voice to Filipino if available
+                const voices = speechSynthesis.getVoices();
+                const filipinoVoice = voices.find(voice => 
+                    voice.lang.includes('fil') || voice.name.includes('Filipino')
+                ) || voices[0];
+                
+                utterance.voice = filipinoVoice;
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                console.log("Speech synthesis not supported");
+            }
+        }
+
+        // Add click event listeners to all points
+        document.querySelectorAll('.point').forEach(point => {
+            point.addEventListener('click', function() {
+                const pointNumber = this.getAttribute('data-point');
+                const textContent = this.querySelector('.point-text').textContent;
+                
+                // Remove active class from all points
+                document.querySelectorAll('.point').forEach(p => p.classList.remove('active'));
+                
+                // Add active class to current point
+                this.classList.add('active');
+                
+                // Speak the text
+                speakText(textContent, pointNumber);
+                
+                // Play audio file (if available)
+                if (audioFiles[pointNumber]) {
+                    const audio = new Audio(audioFiles[pointNumber]);
+                    audio.play().catch(e => console.log("Audio playback failed:", e));
+                }
+            });
+        });
+
+        // Initialize voices after page loads
+        window.addEventListener('load', () => {
+            if ('speechSynthesis' in window) {
+                speechSynthesis.onvoiceschanged = () => {
+                    console.log("Voices loaded");
+                };
+            }
+        });
+    </script>
+</body>
+</html>
